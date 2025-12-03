@@ -1,0 +1,8 @@
+C:\Users\choco\OneDrive\Documentos\VS 2022 C#\Búsquedas\bin\Debug\Búsquedas.exe.config
+C:\Users\choco\OneDrive\Documentos\VS 2022 C#\Búsquedas\bin\Debug\Búsquedas.exe
+C:\Users\choco\OneDrive\Documentos\VS 2022 C#\Búsquedas\bin\Debug\Búsquedas.pdb
+C:\Users\choco\OneDrive\Documentos\VS 2022 C#\Búsquedas\obj\Debug\Búsquedas.csproj.AssemblyReference.cache
+C:\Users\choco\OneDrive\Documentos\VS 2022 C#\Búsquedas\obj\Debug\Búsquedas.csproj.CoreCompileInputs.cache
+C:\Users\choco\OneDrive\Documentos\VS 2022 C#\Búsquedas\obj\Debug\Búsquedas.exe
+C:\Users\choco\OneDrive\Documentos\VS 2022 C#\Búsquedas\obj\Debug\Búsquedas.pdb
+C:\Users\choco\OneDrive\Documentos\VS 2022 C#\Búsquedas\obj\Debug\Búsquedas.exe.config
